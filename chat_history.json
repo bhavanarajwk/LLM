@@ -1,0 +1,10 @@
+[
+    {
+        "prompt": "what is java",
+        "response": " Java is a programming language that was created in 1995 by James Gosling at Sun Microsystems. It's an object-oriented language, which means it focuses on the organization of data into objects and how those objects interact with each other. It's one of the most popular programming languages in the world, used for building applications and software solutions in many industries.\n"
+    },
+    {
+        "prompt": "what is jdk",
+        "response": " Java Development Kit (JDK) refers to the set of libraries and tools that enable developers to create Java applications. It includes the core components for building, running, and testing Java code. JDK is used by many people and organizations as the foundation for developing and maintaining a wide range of software products.\n"
+    }
+]
